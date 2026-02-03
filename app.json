@@ -44,6 +44,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "b89ff23b-2917-4b80-8b12-20b907c35af5"
+      }
+    },
+    "owner": "klerith"
   }
 }
